@@ -6,3 +6,4 @@ streamlit
 requests
 python-multipart
 pytest
+httpx
