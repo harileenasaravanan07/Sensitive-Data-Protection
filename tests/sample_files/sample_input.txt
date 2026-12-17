@@ -1,0 +1,5 @@
+User: Demo
+Email: demo@example.com
+Password: demoPass123!
+API Key: demo_api_key_123456789
+Access Token: demo_access_token_123456789

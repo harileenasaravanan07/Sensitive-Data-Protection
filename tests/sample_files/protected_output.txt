@@ -1,0 +1,9 @@
+Customer Details
+
+Email: d***@example.com
+Phone: XXXXXX3210
+PAN: XXXXX1234F
+Aadhaar: XXXX XXXX 9012
+Card: XXXXXXXXXXXX1111
+*************************
+API_KEY: *******************6789

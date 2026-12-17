@@ -1,0 +1,7 @@
+{
+    "user": "Demo",
+    "email": "demo@example.com",
+    "password": "demoPass123!",
+    "api_key": "demo_api_key_123456789",
+    "access_token": "demo_access_token_123456789"
+}
