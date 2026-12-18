@@ -1,0 +1,78 @@
+SENSITIVE DATA PROTECTION SYSTEM  
+COMPANY SETUP AND RUN INSTRUCTIONS
+
+**Prerequisites**
+- Python 3.10 or later
+- Internet connection for initial dependency installation
+
+**1. Extract the project ZIP**
+
+Extract `Sensitive_Data_Protection_Submission.zip` to your preferred location.
+
+**2. Open the project folder**
+
+Open PowerShell or the VS Code terminal inside the extracted project folder.
+
+**3. Create a virtual environment**
+
+```powershell
+python -m venv .venv
+```
+
+**4. Activate the environment**
+
+Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+**5. Install dependencies**
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+**6. Start the backend**
+
+```powershell
+python -m uvicorn api.main:app --reload
+```
+
+Keep this terminal running.
+
+**7. Start the frontend**
+
+Open a second terminal, activate the environment, and run:
+
+```powershell
+python -m streamlit run app/app.py
+```
+
+Open the local URL displayed in the terminal.
+
+**8. Access API documentation**
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+**Supported formats**
+- TXT
+- CSV
+- JSON
+
+**Supported detection categories**
+Email, Phone, PAN, Aadhaar, Payment Card, Password, API Key and Access Token.
+
+**Testing**
+
+Run the automated tests:
+
+```powershell
+python -m pytest -v
+```
+
+The project was verified with 26 passing tests in a fresh virtual environment.
+
+**Important:** This application is designed for local demonstration. Use synthetic test data only. Do not upload real personal information or credentials.
